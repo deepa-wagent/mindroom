@@ -5,6 +5,32 @@
         <link>https://github.com/mindroom-ai/mindroom</link>
         <description>Signed MindRoom macOS app updates.</description>
         <item>
+            <title>2026.12.826</title>
+            <pubDate>Thu, 31 Dec 2026 08:41:57 +0000</pubDate>
+            <link>https://github.com/mindroom-ai/mindroom</link>
+            <sparkle:version>4142</sparkle:version>
+            <sparkle:shortVersionString>2026.12.826</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Release 2026.12.826
+
+## 📊 Statistics
+- 📦 **1** commits
+- 👥 **1** contributors
+
+## 📝 Changes
+
+- [Make the dead-display input test deterministic (#5609)](https://github.com/mindroom-ai/mindroom/commit/88f631d97) by @basnijholt
+## 👥 Contributors
+@basnijholt
+
+
+---
+🙏 Thank you for using this project! Please report any issues or feedback on the GitHub repository.
+]]></description>
+            <enclosure url="https://github.com/mindroom-ai/mindroom/releases/download/v2026.12.826/MindRoom.zip" length="130726050" type="application/octet-stream" sparkle:edSignature="uD/CwHjrb7+RNvjTU+rR8x+/okoAKSIcFRbm4RJ8FtlRC9emXjzXONZVzmOwKSS9/Lj8I1GWPCH3jr7Rj7YICw=="/>
+        </item>
+        <item>
             <title>2026.12.589</title>
             <pubDate>Mon, 21 Dec 2026 01:35:37 +0000</pubDate>
             <link>https://github.com/mindroom-ai/mindroom</link>
